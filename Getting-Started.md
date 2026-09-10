@@ -2,7 +2,7 @@
 
 ## Repository purpose
 
-ebuild â€” Unified Embedded Build System
+ebuild — Unified Embedded Build System
 
 ## First steps
 

@@ -1,6 +1,6 @@
 # ebuild
 
-ebuild â€” Unified Embedded Build System
+ebuild — Unified Embedded Build System
 
 This wiki is a maintained navigation layer for [embeddedos-org/ebuild](https://github.com/embeddedos-org/ebuild). Source files on the `master` default branch remain authoritative for code, commands, policies, and release behavior.
 

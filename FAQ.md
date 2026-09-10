@@ -2,7 +2,7 @@
 
 ## What is `ebuild`?
 
-ebuild â€” Unified Embedded Build System
+ebuild — Unified Embedded Build System
 
 ## Which branch does this wiki describe?
 
